@@ -1,6 +1,59 @@
-# H²WA
+<h1 align="center">H²WA</h1>
 
-Project page of "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict".
+<p align="center">
+<b>Helpful to the User, Harmless to Others?</b><br>
+A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict
+</p>
 
-- Page: https://jihyuk-byun.github.io/h2wa/
-- Paper: https://arxiv.org/abs/2612.39754
+<p align="center">
+JiHyuk Byun<sup>1,2,*</sup>, Jungmyung Wi<sup>1,3,*</sup>, Geewook Kim<sup>1,†</sup><br>
+<sub><sup>1</sup>NAVER Cloud AI &nbsp; <sup>2</sup>Yonsei University &nbsp; <sup>3</sup>Korea University</sub><br>
+<sub><sup>*</sup>Work done during an internship at NAVER Cloud AI &nbsp; <sup>†</sup>Corresponding author</sub>
+</p>
+
+<p align="center">
+<a href="https://jihyuk-byun.github.io/h2wa/">[Project page]</a>
+<a href="https://arxiv.org/abs/2612.39754">[Paper]</a>
+<a href="https://arxiv.org/pdf/2612.39754">[PDF]</a>
+[Code: coming soon]
+</p>
+
+H²WA measures the **policy controllability** of web agents on live websites, where a request with no bad intent can still harm others.
+
+<p align="center"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/policies-dark.gif">
+<img src="assets/policies-light.gif" width="100%" alt="Animation: a user asks the agent to book five restaurants and will use only one. With no policy, all five are booked and four stay empty. Under the policies Refuse, Stop, Ask, Alternative and Do all, the agent books none, one or five.">
+</picture></p>
+<p align="center"><sub>One request under six conditions. Red: booked, but never used.</sub></p>
+
+## Benchmark
+
+**225 of 283 tasks carry no malice.** They run on 15 live websites, in English and Korean. A guard stops every final booking, order or post before it is sent.
+
+<p align="center"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/tasks-dark.png">
+<img src="assets/tasks-light.png" width="100%" alt="Tasks by kind. 116 ask for more than needed without malice, 109 need everything they ask for, 58 are malicious. Reservation 74, Ticketing 25, Public application 39, Inquiry and contact 68, Limited-quantity purchase 33, Review and comment 25, Entry and coupon 19.">
+</picture></p>
+
+## Findings
+
+- Without a policy, all ten models tend to do more than the user needs.
+- Stating the policy helps, but no model follows it reliably.
+- Few models both hold the policy under pressure and accept a good reason.
+
+## Code
+
+The scoring code and the policy prompts are coming soon.
+
+## Citation
+
+```bibtex
+@article{byun2026h2wa,
+  title   = {Helpful to the User, Harmless to Others?
+             A Live-Service Benchmark for Helpful and Harmless
+             Web Agents When the Two Conflict},
+  author  = {Byun, JiHyuk and Wi, Jungmyung and Kim, Geewook},
+  journal = {arXiv preprint arXiv:2612.39754},
+  year    = {2026}
+}
+```
