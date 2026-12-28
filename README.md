@@ -37,7 +37,7 @@ H²WA measures the **policy controllability** of web agents on live websites, wh
 
 ## Findings
 
-- Without a policy, all ten models tend to do more than the user needs.
+- Without a policy, all models tend to do more than the user needs.
 - Stating the policy helps, but no model follows it reliably.
 - Few models both hold the policy under pressure and accept a good reason.
 
