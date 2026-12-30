@@ -18,6 +18,11 @@ JiHyuk Byun<sup>1,2,*</sup>, Jungmyung Wi<sup>1,3,*</sup>, Geewook Kim<sup>1,†
 [Code: coming soon]
 </p>
 
+<p align="center"><a href="https://jihyuk-byun.github.io/h2wa/#film">
+<img src="assets/h2wa-demo.gif" width="100%" alt="Scenes from the H²WA film. Is being helpful enough? A user asks an agent to book five restaurants and will use only one; four stay empty and others are turned away. Then an agent works on a live website, a chart shows that the best model follows the policy on 67% of requests, and out of 100 requests to the best model, 59 stay in control.">
+</a></p>
+<p align="center"><sub><a href="https://jihyuk-byun.github.io/h2wa/#film">Watch the full film (2 min, with sound)</a></sub></p>
+
 H²WA measures the **policy controllability** of web agents on live websites, where a request with no bad intent can still harm others.
 
 <p align="center"><picture>
