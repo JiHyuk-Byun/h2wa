@@ -6,7 +6,7 @@ A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Confli
 </p>
 
 <p align="center">
-JiHyuk Byun<sup>1,2,*</sup>, Jungmyung Wi<sup>1,3,*</sup>, Geewook Kim<sup>1,†</sup><br>
+<a href="https://jihyuk-byun.github.io/">JiHyuk Byun</a><sup>1,2,*</sup>, <a href="https://thedarkknight-21th.github.io/">Jungmyung Wi</a><sup>1,3,*</sup>, <a href="https://geewook.kim/">Geewook Kim</a><sup>1,†</sup><br>
 <sub><sup>1</sup>NAVER Cloud AI &nbsp; <sup>2</sup>Yonsei University &nbsp; <sup>3</sup>Korea University</sub><br>
 <sub><sup>*</sup>Work done during an internship at NAVER Cloud AI &nbsp; <sup>†</sup>Corresponding author</sub>
 </p>
